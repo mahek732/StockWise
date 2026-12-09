@@ -1,0 +1,6 @@
+{
+  "name": "StockWise",
+  "description": "Dark-mode SaaS Inventory & Stock Analytics Dashboard with real-time valuation, stock alerts, purchase orders, and POS billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
